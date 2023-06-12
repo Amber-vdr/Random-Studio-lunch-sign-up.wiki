@@ -1,6 +1,5 @@
 ## Gezamenlijke Miro Board
-
-Tijdens de sprint kick-off en sprint-planning hebben we (de gehele opleiding) gezamenlijk een Miro Board gemaakt van de dev-lifecycle. Bij elke fase hebben we onderdelen neergezet, wat bij die specifieke fase hoort. 
+Tijdens de sprint kick-off en sprint-planning hebben we (de gehele opleiding) gezamenlijk een Miro Board gemaakt van de dev-lifecycle. Bij elke fase hebben we onderdelen neergezet, wat bij die specifieke fase hoort. Dit vind ik persoonlijk (Amber) erg handig om naast me te hebben zodat ik altijd kan kijken of ik nog onderdelen mis.
 
 <img align="center" src="https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861033/346f1680-d67e-4f9b-a97f-07e7377e863c">
 
