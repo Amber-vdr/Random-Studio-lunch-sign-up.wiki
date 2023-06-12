@@ -15,7 +15,7 @@ Daarna heb ik een overzicht gemaakt van welke pagina's er moeten komen en welke 
 ![WhatsApp Image 2023-06-12 at 13 55 35](https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/6ee5d5bb-e1bc-481b-8973-cd4197c3afbe)
 <br>_Pagina overzicht_
 
-Hierna heb ik wat schetsen gemaakt voor het overzicht van de dag, week en maand. Hierin kun je zien wie er allemaal mee eet welke dag. En in de maandoverzicht ook wie er de vorige maanden heeft mee gegeten.
+Hierna heb ik wat schetsen gemaakt voor het overzicht van de dag, week en maand. Hierin kun je zien wie er allemaal mee-eet welke dag. En in de maandoverzicht ook wie er de vorige maanden heeft mee gegeten.
 ![WhatsApp Image 2023-06-12 at 13 55 35](https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/cf4cc895-fd98-4c64-93e2-003c57b7b68c)
 ![WhatsApp Image 2023-06-12 at 13 55 35](https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/3f0412b7-f6ef-40f4-a983-3f061a6dc696)
 <br>_Dag-/week- en maand-overzicht_
@@ -32,6 +32,14 @@ Ik ben de ontwerpfase begonnen door inspiratie op te doen op Pinterest. Ik heb d
 
 
 ## 🖌️ Figma schetsen Amber
+Ik heb geen papieren schetsen gemaakt omdat ik eigenlijk meteen in een knoop terecht kwam. Random Studio heeft geen styleguide en hun design is heel minimalistisch en strak waardoor ik totaal geen inspiratie had. Uiteindelijk ben ik maar begonnen in Figma en heb ik dit ontwerp gerealiseerd. Ik heb ook inspiratie opgedaan door te kijken naar hun eigen website en dacht dat ik het beste voor een minimalistisch ontwerp kon gaan, wat goed aansluit bij hun website.
+
+De opdrachtgever vertelde dat ze de webapplicatie in de keuken willen laten zien, dus leek het me een leuk idee om dan een soort `home-page` te gaan maken zodat de lunch sign-up getoond kan worden op een scherm in de keuken.
+
+Ik had het idee om een progress bar toe te voegen zodat gebruikers weten hoe lang het nog duurt totdat ze klaar zijn met het invullen van het formulier. Ik ga in de progress bar nog titels erbij toe voegen zodat dit meer toegankelijk is. 
+
+Ik heb alle eisen van de lunch sign-up opgeschreven en daarmee rekening gehouden tijdens het ontwerpen.
+
 Dit zijn de schetsen [die Amber heeft gemaakt](https://www.figma.com/file/AEPY5QEwhxPWoHNPUI3rvs/Random-Studio-x-Lunch-Sign-up?type=design&node-id=0%3A1&t=vDpAOa0buefHpwRi-1):
 <img width="889" alt="Scherm­afbeelding 2023-06-12 om 10 53 15" src="https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/ee5e6b86-adf3-4b81-b3c7-7b73092ae938">-
 <br>_Figma Amber_
