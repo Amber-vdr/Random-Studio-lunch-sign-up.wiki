@@ -15,6 +15,10 @@ Daarna heb ik een overzicht gemaakt van welke pagina's er moeten komen en welke 
 ![WhatsApp Image 2023-06-12 at 13 55 35](https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/6ee5d5bb-e1bc-481b-8973-cd4197c3afbe)
 <br>_Pagina overzicht_
 
+Hierna heb ik wat schetsen gemaakt voor het overzicht van de dag, week en maand. Hierin kun je zien wie er allemaal mee eet welke dag. En in de maandoverzicht ook wie er de vorige maanden heeft mee gegeten.
+![WhatsApp Image 2023-06-12 at 13 55 35](https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/cf4cc895-fd98-4c64-93e2-003c57b7b68c)
+![WhatsApp Image 2023-06-12 at 13 55 35](https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/3f0412b7-f6ef-40f4-a983-3f061a6dc696)
+<br>_Dag-/week- en maand-overzicht_
 
 
 ## Figma schetsen Maaike
