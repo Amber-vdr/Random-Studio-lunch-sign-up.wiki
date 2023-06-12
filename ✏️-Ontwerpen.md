@@ -23,7 +23,7 @@ Hierna heb ik wat schetsen gemaakt voor het overzicht van de dag, week en maand.
 
 ## 🎨 Figma schetsen Maaike
 <img width="838" alt="Scherm­afbeelding 2023-06-12 om 10 52 42" src="https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/928dbe18-23b9-4262-9134-da8ba87c396c">
-<br>_Figma schetsen Maaike (mobiel)_
+<br>_Figma ontwerp Maaike mobiel_
 
 
 ## 🖌️ Figma schetsen Amber
