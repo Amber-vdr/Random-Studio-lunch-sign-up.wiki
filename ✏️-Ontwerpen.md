@@ -20,11 +20,16 @@ Hierna heb ik wat schetsen gemaakt voor het overzicht van de dag, week en maand.
 ![WhatsApp Image 2023-06-12 at 13 55 35](https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/3f0412b7-f6ef-40f4-a983-3f061a6dc696)
 <br>_Dag-/week- en maand-overzicht_
 
-
 ## 🎨 Figma schetsen Maaike
 We hebben eerst individueel ontwerpen gemaakt in Figma. Daarna hebben we deze gecombineerd tot een design waar we beide tevreden over zijn. Dit zijn de [schetsen die Maaike heeft gemaakt](https://www.figma.com/file/wsIIOQ0aqGnRb2rMPTsE3N/Untitled?type=design&node-id=0%3A1&t=0UAWaVu7ihLZ7lhE-1):
 <img width="838" alt="Scherm­afbeelding 2023-06-12 om 10 52 42" src="https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/928dbe18-23b9-4262-9134-da8ba87c396c">-
 <br>_Figma Maaike_
+
+## 🧠 Brainstormen Amber
+Ik ben de ontwerpfase begonnen door inspiratie op te doen op Pinterest. Ik heb daar een board aangemaakt genaamd Sign-up omdat ik ook zoiets moet gaan maken voor de opdrachtgever. Omdat ik zo ben gaan kijken kwam ik uiteindelijk op een idee waardoor ik meteen in Figma ben gedoken.
+
+![image](https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861033/da6cf52c-1179-4624-9870-7f5f1c31e507)
+
 
 ## 🖌️ Figma schetsen Amber
 Dit zijn de schetsen [die Amber heeft gemaakt](https://www.figma.com/file/AEPY5QEwhxPWoHNPUI3rvs/Random-Studio-x-Lunch-Sign-up?type=design&node-id=0%3A1&t=vDpAOa0buefHpwRi-1):
