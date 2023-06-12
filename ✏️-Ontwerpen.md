@@ -1,4 +1,4 @@
-## 📌 Doelstelling
+## 🗣️ Over de opdracht
 Het doel voor de lunch opdracht is het duidelijk maken voor de kok hoeveel maaltijden er
 gekookt moeten worden elke dag. Ook moet aanmelden voor de lunch zo pijnloos en snel
 mogelijk gedaan worden. Hier kun je invullen welke dagen je mee eet, of je allergieën hebt, en of je nog een notitie wilt achterlaten voor de chef. Zodra je je aanwezigheid een keer erin hebt gezet, zou je het liefst
