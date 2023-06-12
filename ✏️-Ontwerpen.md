@@ -1,5 +1,11 @@
-## Opdracht
+## 📂 Achtergrondinformatie
 Ontwerp en maak een data driven online concept voor een opdrachtgever.
+
+## 📚 Opdrachtomschrijving
+Een data driven online concept voor een opdrachtgever.
+
+## 📌 Doelstelling
+In de sprint Proof of Concept ga je een opdrachtgever helpen met een data-driven online concept. In deze mini-meesterproef laat je zien wat je kan bereiken in 3 weken. Pas daarbij alle opgedane kennis en vaardigheden toe die je in semester 1 én semester 2 heb opgedaan.
 
 ## Papier schetsen
 Ik heb een eerste opzet gemaakt op papier. Ik heb wat dingen opgeschreven die me opvielen aan hun eigen website zoals bijvoorbeeld dat de tekst links is uitgelijnd, dat linkjes worden getoond met een streep eronder, de afbeeldingen bestaan uit 4 hoeken, en dat de tekst geen vak heeft. Ik heb een openingsscherm geschetst, een voorbeeld van een button die ze gebruiken op hun eigen website, hoe de vragenlijst eruit zou kunnen zien (een pop-up voor de lijst welke dagen je aanwezig bent of gewoon een aanvinklijst binnen de vragenlijst), maar ik heb ook een lijstje gemaakt met wat ik in de website wil verwerken (Naam, allergie, dagen dat je mee eet, dag/maand/week overzicht, notitie kunnen toevoegen, gast kunnen toevoegen).
