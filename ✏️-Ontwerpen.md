@@ -1,3 +1,9 @@
+## Papier schetsen
+Ik heb een eerste opzet gemaakt op papier. Ik heb wat dingen opgeschreven die me opvielen aan hun eigen website zoals bijvoorbeeld dat de tekst links is uitgelijnd, dat linkjes worden getoond met een streep eronder, de afbeeldingen bestaan uit 4 hoeken, en dat de tekst geen vak heeft. Ik heb een openingsscherm geschetst, een voorbeeld van een button die ze gebruiken op hun eigen website, hoe de vragenlijst eruit zou kunnen zien (een pop-up voor de lijst welke dagen je aanwezig bent of gewoon een aanvinklijst binnen de vragenlijst), maar ik heb ook een lijstje gemaakt met wat ik in de website wil verwerken (Naam, allergie, dagen dat je mee eet, dag/maand/week overzicht, notitie kunnen toevoegen, gast kunnen toevoegen).
+
+![WhatsApp Image 2023-06-12 at 13 55 35](https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/3b17c379-bbd5-4dac-bf6b-a01b12b0a489)
+<br>_Eerste opzet_
+
 ## Figma schetsen Maaike
 <img width="838" alt="Scherm­afbeelding 2023-06-12 om 10 52 42" src="https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/928dbe18-23b9-4262-9134-da8ba87c396c">
 
