@@ -22,18 +22,21 @@ Hierna heb ik wat schetsen gemaakt voor het overzicht van de dag, week en maand.
 
 
 ## 🎨 Figma schetsen Maaike
+We hebben eerst individueel ontwerpen gemaakt in Figma. Daarna hebben we deze gecombineerd tot een design waar we beide tevreden over zijn. Dit zijn de schetsen die Maaike heeft gemaakt:
 <img width="838" alt="Scherm­afbeelding 2023-06-12 om 10 52 42" src="https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/928dbe18-23b9-4262-9134-da8ba87c396c">-
 <br>_Figma Maaike_
 
-
 ## 🖌️ Figma schetsen Amber
+Dit zijn de schetsen die Amber heeft gemaakt:
 <img width="889" alt="Scherm­afbeelding 2023-06-12 om 10 53 15" src="https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/ee5e6b86-adf3-4b81-b3c7-7b73092ae938">-
 <br>_Figma Amber_
 
 ## 🎨 x 🖌️  Figma schetsen gecombineerd
+Onze ontwerpen hebben we gecombineerd tot het volgende ontwerp:
 <img width="726" alt="Scherm­afbeelding 2023-06-12 om 10 54 08" src="https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/e1890dee-d9bd-4b9d-a7a7-b8a31b959924">-
 <br>_Figma gecombineerd_
 
 ## 🖥️ Desktop schetsen Figma
+Aan de hand van de gecombineerde mobile schetsen hebben we een desktop versie gemaakt:
 <img width="881" alt="Scherm­afbeelding 2023-06-12 om 14 22 45" src="https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/c2108283-8cd9-488e-b0ae-79e6aa5841c2">- 
 <br>_Figma desktop_
