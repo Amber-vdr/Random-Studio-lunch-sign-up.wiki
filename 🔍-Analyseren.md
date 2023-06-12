@@ -9,5 +9,4 @@ In deze fase hebben Maaike en ik (Amber) vooral geïnventariseerd. We hebben sam
 <img align="center" src="https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861033/354ba6d5-fb13-4182-9130-338f357bb0ba">
 
 ## Teamcanvas
-
 We hebben ook een Team Canvas gemaakt waarin we onze afspraken centraal zetten. De link naar het Miro Board kun je hier vinden: [Team Canvas - Maaike & Amber](https://miro.com/app/board/uXjVM_w6nz4=/)
