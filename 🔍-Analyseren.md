@@ -3,10 +3,11 @@ Tijdens de sprint kick-off en sprint-planning hebben we (de gehele opleiding) ge
 
 <img align="center" src="https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861033/346f1680-d67e-4f9b-a97f-07e7377e863c">
 
-
-
 ## Inventariseren opdracht & Project Board
-In deze fase hebben Maaike en ik (Amber) vooral geïnventariseerd. We hebben samen de opdracht gelezen en gekeken wat er allemaal nodig is om de lunch-sign up te gaan maken. Hierdoor zijn we vervolgens door gegaan om een project board te gaan maken waarin we alle taken opschrijven en indelen. Als je het Project Board wilt inzien, kan dat hier: [Studio Random Lunch Sign-up tasks](https://github.com/users/Amberhva/projects/1/views/1)
+In deze fase hebben Maaike en ik (Amber) vooral geïnventariseerd. We hebben samen de opdracht gelezen en gekeken wat er allemaal nodig is om de lunch-sign up te gaan maken. Hierdoor zijn we vervolgens door gegaan om een project board te gaan maken waarin we alle taken opschrijven en indelen. Als je het Project Board wilt inzien, kan dat hier: [Studio Random Lunch Sign-up tasks](https://github.com/users/Amberhva/projects/1/views/1). Na het invullen van het project board heb ik (Amber) zelfstandig gekeken naar de documenten die we gekregen hebben. We hebben een presentation deck gekregen, wat onze styleguide is, waarin alle fonts en kleuren staan die we moeten gebruiken. Dit heb ik (Amber) doorgenomen om te kijken waarmee ik moet werken als ik een Figma ontwerp maak. Daarnaast hebben we ook Google Spreadsheet gekregen die we nodig hebben voor de lunch sign-up. Dit heb ik (Amber) ook doorgenomen om te kijken hoe de API eruit ziet.
 
 <img align="center" src="https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861033/354ba6d5-fb13-4182-9130-338f357bb0ba">
 
+## Teamcanvas
+
+We hebben ook een Team Canvas gemaakt waarin we onze afspraken centraal zetten. De link naar het Miro Board kun je hier vinden: [Team Canvas - Maaike & Amber](https://miro.com/app/board/uXjVM_w6nz4=/)
