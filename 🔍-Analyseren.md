@@ -7,5 +7,6 @@ Tijdens de sprint kick-off en sprint-planning hebben we (de gehele opleiding) ge
 
 ## Inventariseren opdracht & Project Board
 In deze fase hebben Maaike en ik (Amber) vooral geïnventariseerd. We hebben samen de opdracht gelezen en gekeken wat er allemaal nodig is om de lunch-sign up te gaan maken. Hierdoor zijn we vervolgens door gegaan om een project board te gaan maken waarin we alle taken opschrijven en indelen. Als je het Project Board wilt inzien, kan dat hier: [Studio Random Lunch Sign-up tasks](https://github.com/users/Amberhva/projects/1/views/1)
+
 <img align="center" src="https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861033/354ba6d5-fb13-4182-9130-338f357bb0ba">
 
