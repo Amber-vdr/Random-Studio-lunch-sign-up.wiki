@@ -1,1 +1,11 @@
-.
+## Gezamenlijke Miro Board
+
+Tijdens de sprint kick-off en sprint-planning hebben we (de gehele opleiding) gezamenlijk een Miro Board gemaakt van de dev-lifecycle. Bij elke fase hebben we onderdelen neergezet, wat bij die specifieke fase hoort. 
+
+<img align="center" src="https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861033/346f1680-d67e-4f9b-a97f-07e7377e863c">
+
+
+
+## Inventariseren opdracht
+In deze fase hebben Maaike en ik (Amber) vooral geïnventariseerd. We hebben samen de opdracht gelezen en gekeken wat er allemaal nodig is om de lunch-sign up te gaan maken. We zijn ook samen op ideeën gekomen 
+
