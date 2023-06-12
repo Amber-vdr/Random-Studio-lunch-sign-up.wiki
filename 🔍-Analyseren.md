@@ -12,3 +12,5 @@ Na het invullen van het project board hebben we gekeken naar de documenten die w
 
 ## Teamcanvas
 We hebben ook een Team Canvas gemaakt waarin we onze afspraken centraal zetten. De link naar het Miro Board kun je hier vinden: [Team Canvas - Maaike & Amber](https://miro.com/app/board/uXjVM_w6nz4=/)
+<img width="945" alt="Scherm­afbeelding 2023-06-12 om 15 26 13" src="https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/5656b836-21cc-4552-852f-c1aaba229d6c">
+_Team canvas Amber en Maaike_
