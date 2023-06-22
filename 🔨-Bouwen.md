@@ -11,7 +11,7 @@ https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/34dcd2d
 ## 👩🏼‍💻 Code Amber
 
 ### SheetDB - Google Spreadsheet
-Voor de sign-up pagina heb ik heel veel nieuwe dingen mogen doen. Ik moest een connectie maken met een Google Spreadsheet. Dat was eigenlijk de API wat gebruikt moest worden voor de lunch-sign-up. Van Robin hebben Maaike en ik een hele handige tip gekregen. Maak gebruik van SheetDB, zodat je van een Google Spreadsheet een API-database kan gaan maken.
+Voor de sign-up pagina heb ik heel veel nieuwe dingen mogen doen. Ik moest een connectie maken met een Google Spreadsheet. Dat was eigenlijk de API wat gebruikt moest worden voor de lunch-sign-up. Van Robin hebben Maaike en ik een hele handige tip gekregen. Maak gebruik van SheetDB, zodat je van een Google Spreadsheet een API-database kan gaan maken en de cellen van de Google Sheet hoeft aan te spreken.
 
 ![image](https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861033/dfcb2b13-4937-4c4f-8551-8c93b937c039)
 
