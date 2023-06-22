@@ -215,7 +215,7 @@ server.get("/week-schedule", async (req, res) => {
 ```
 
 ### Day-schedule.ejs
-De day-schedule ziet er als volgt uit:
+De code controleert of er personen beschikbaar zijn op donderdag en laat de namen van de personen zien als dat het geval is. Als er geen personen beschikbaar zijn, wordt een melding weergegeven dat er geen personen beschikbaar zijn op donderdag. De day-schedule.ejs code ziet er als volgt uit:
 ```ejs
 <div day-section class="container-days">
   <% if (day === "Thursday" && personsThursday && personsThursday.length > 0) { %> <% personsThursday.forEach(function(person) { %>
@@ -225,5 +225,23 @@ De day-schedule ziet er als volgt uit:
    <% } else { %>
       <p>No persons available on Thursday.</p>
   <% } %>
+</div>
+```
+
+### Week-schedule.ejs
+De code in week-schedule.ejs genereert dynamisch de inhoud voor elke dag van de week op basis van de gegevens in de "scheduleData" array. Voor elke dag worden de personen die op die dag werken weergegeven en er is een knop beschikbaar om je aan te melden voor de week. Het <div>-element met de class "active" wordt gebruikt om de eerste dag (maandag) standaard als actief te markeren.
+
+```ejs
+<div class="tab-content">
+     <% var days = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"]; %>
+        <% days.forEach(function(day) { %>
+           <% var persons = scheduleData.filter(function(entry) { return entry.officeDays.includes(day); }); %>
+            <div id="<%= day.toLowerCase() %>" data-tab-content <% if (day === "Monday") { %>class="active"<% } %>>
+              <% persons.forEach(function(person) { %>
+                    <p week-p><%= person.name %></p>
+                <% }); %>
+                <a href="/sign-up"><button class="plus-button-week">+</button></a>
+            </div>
+     <% }); %>
 </div>
 ```
