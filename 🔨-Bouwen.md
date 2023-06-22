@@ -123,7 +123,7 @@ Je kunt meerdere dagen in de week op kantoor zijn, daarom heb ik ervoor gekozen 
             </form>
 ```
 
-### Het formulier met data versturen
+### POST - Het formulier met data versturen
 De checkboxes mee sturen naar de Google Spreadsheet is wel echt één van de moeilijkste dingen wat ik heb gedaan deze sprint. Het lukte mij maar steeds niet om de gehele array mee te sturen naar de Google Sheet. Alleen de eerst gekozen dag of allergie werd meegestuurd. Na héél veel vragen aan ChatGPT ben ik er uiteindelijk achter gekomen hoe ik dit dus moest doen. Ik moest de `name` in de `input` veranderen naar `data[naam van de titel van de juiste kolom in de Google Sheet]`. Daarna heb ik de onderstaande code toegevoegd. 
 
 Wat er eigenlijk gebeurd is:
@@ -183,3 +183,5 @@ form.addEventListener("submit", (e) => {
         });
 });
 ```
+
+### GET - De data in day-schedule en week-schedula laten zien
