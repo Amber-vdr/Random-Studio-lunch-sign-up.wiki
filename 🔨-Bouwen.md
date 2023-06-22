@@ -213,3 +213,17 @@ server.get("/week-schedule", async (req, res) => {
     }
 });
 ```
+
+### Day-schedule.ejs
+De day-schedule ziet er als volgt uit:
+```ejs
+<div day-section class="container-days">
+  <% if (day === "Thursday" && personsThursday && personsThursday.length > 0) { %> <% personsThursday.forEach(function(person) { %>
+     <p day-p><%= person.name %></p>
+   <% }); %>
+     <a href="/sign-up"><button class="plus-button">+</button></a>
+   <% } else { %>
+      <p>No persons available on Thursday.</p>
+  <% } %>
+</div>
+```
