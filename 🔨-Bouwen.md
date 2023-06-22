@@ -22,3 +22,164 @@ Zie hieronder de Google Sheet die ik heb gemaakt:
 De Google Sheet veranderd in een API-database:
 
 ![image](https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861033/112bbcc5-b217-4413-802a-fd1fc45b9bf3)
+
+### Sign-up formulier
+Dit is het formulier wat ik heb gebouwd wat ervoor zorgt dat alle juiste data wordt ingevuld en verstuurd. Random Studio wilde namelijk hebben dat iedereen ook kon invullen welke dagen ze op kantoor zijn, dat je de allergieën kan kiezen en of je vegetarisch, vegan etc. bent. 
+
+Je kunt meerdere dagen in de week op kantoor zijn, daarom heb ik ervoor gekozen om checkboxes te gebruiken. Dit ook hetzelfde voor allergieën. Mensen kunnen meerdere allergieën hebben en het is dan wel zo fijn dat dit ook in de Google Sheet komt te staan. 
+```ejs
+<form method="post" action="https://sheetdb.io/api/v1/vq0fsa3zwdx2d" id="sheetdb-form" class="sign-up-form">
+                <!-- Start log in page -->
+                <fieldset class="page">
+                    <legend class="form-legend">What is your name?</legend>
+
+                    <div class="field">
+                        <!-- <label for="firstname">Name</label> -->
+                        <input type="text" id="firstname" name="data[name]" placeholder="Name" required autocomplete="name" />
+                    </div>
+
+                    <div class="field">
+                        <!-- <label for="lastname">Last name</label> -->
+                        <input type="text" id="lastname" name="data[last-name]" placeholder="Last name" required autocomplete="last-name" />
+                    </div>
+                </fieldset>
+                <!-- End log in page -->
+
+                <!-- Start office page -->
+                <fieldset class="page">
+                    <legend class="form-legend">On which days will you be in the office?</legend>
+
+                    <div class="field">
+                        <div class="options-group">
+                            <label><input type="checkbox" name="data[office-days][]" value="Monday" autocomplete="on" /> Monday</label>
+                            <label><input type="checkbox" name="data[office-days][]" value="Tuesday" autocomplete="on" /> Tuesday</label>
+                            <label><input type="checkbox" name="data[office-days][]" value="Wednesday" autocomplete="on" /> Wednesday</label>
+                            <label><input type="checkbox" name="data[office-days][]" value="Thursday" autocomplete="on" /> Thursday</label>
+                            <label><input type="checkbox" name="data[office-days][]" value="Friday" autocomplete="on" /> Friday</label>
+                        </div>
+                    </div>
+                </fieldset>
+                <!-- End office page -->
+
+                <!-- Start allergy page -->
+                <fieldset class="page">
+                    <legend class="form-legend">Do you have any allergies?</legend>
+
+                    <div class="field">
+                        <div class="allergy-group">
+                            <label><input type="checkbox" name="data[allergy][]" value="Milk" autocomplete="on" /> Milk</label>
+                            <label><input type="checkbox" name="data[allergy][]" value="Eggs" autocomplete="on" /> Eggs</label>
+                            <label><input type="checkbox" name="data[allergy][]" value="Fish" autocomplete="on" /> Fish</label>
+                            <label><input type="checkbox" name="data[allergy][]" value="Shellfish" autocomplete="on" /> Shellfish</label>
+                            <label><input type="checkbox" name="data[allergy][]" value="Tree-nuts" autocomplete="on" /> Tree nuts</label>
+                            <label><input type="checkbox" name="data[allergy][]" value="Peanuts" autocomplete="on" /> Peanuts</label>
+                            <label><input type="checkbox" name="data[allergy][]" value="Wheat" autocomplete="on" /> Wheat</label>
+                            <label><input type="checkbox" name="data[allergy][]" value="Soybeans" autocomplete="on" /> Soybeans</label>
+                            <label><input type="checkbox" name="data[allergy][]" value="Sesame" autocomplete="on" /> Sesame</label>
+                            <label><input type="checkbox" name="data[allergy][]" value="None" autocomplete="on" /> None</label>
+                        </div>
+                    </div>
+                </fieldset>
+                <!-- End allergy page -->
+
+                <!-- Start preference page -->
+                <fieldset class="page">
+                    <legend class="form-legend">Do you have any preferences?</legend>
+
+                    <div class="field">
+                        <div class="preference-group">
+                            <label><input type="radio" name="data[preference]" value="Vegetarian" autocomplete="on" /> Vegetarian</label>
+                            <label><input type="radio" name="data[preference]" value="Pescatarian" autocomplete="on" /> Pescatarian</label>
+                            <label><input type="radio" name="data[preference]" value="Flexitarian" autocomplete="on" />Flexitarian</label>
+
+                            <label><input type="radio" name="data[preference]" value="Vegan" autocomplete="on" /> Vegan</label>
+                            <label><input type="radio" name="data[preference]" value="Halal" autocomplete="on" /> Halal</label>
+                            <label><input type="radio" name="data[preference]" value="Kosher" autocomplete="on" /> Kosher</label>
+                            <label><input type="radio" name="data[preference]" value="None" autocomplete="on" /> None</label>
+                        </div>
+                    </div>
+                </fieldset>
+                <!-- End preference page -->
+
+                <!-- Start notes page -->
+                <fieldset class="page">
+                    <legend class="form-legend">Do you have any notes for the chef?</legend>
+
+                    <div class="field">
+                        <div class="notes-group">
+                            <textarea id="note" name="data[notes]" autocomplete="on"></textarea>
+                        </div>
+                    </div>
+
+                    <!-- Button -->
+                    <div class="container-form">
+                        <button id="btn" class="btn">
+                            <span class="btn_send">SEND</span><span class="btn_sending">SENDING</span>
+                            <span class="btn_sent"></span>
+                        </button>
+                    </div>
+                </fieldset>
+                <!-- End notes page -->
+            </form>
+```
+
+### Het formulier met data versturen
+De checkboxes mee sturen naar de Google Spreadsheet is wel echt één van de moeilijkste dingen wat ik heb gedaan deze sprint. Het lukte mij maar steeds niet om de gehele array mee te sturen naar de Google Sheet. Alleen de eerst gekozen dag of allergie werd meegestuurd. Na héél veel vragen aan ChatGPT ben ik er uiteindelijk achter gekomen hoe ik dit dus moest doen. Ik moest de `name` in de `input` veranderen naar `data[naam van de titel van de juiste kolom in de Google Sheet]`. Daarna heb ik de onderstaande code toegevoegd. 
+
+Wat er eigenlijk gebeurd is:
+1. De code selecteert het HTML-formulier met de ID "sheetdb-form" en slaat het op in de constante form
+2. Er wordt een event listener toegevoegd aan het formulier voor het "submit"-evenement. Dit betekent dat de code wordt uitgevoerd wanneer het formulier wordt verzonden
+3. In de event listener-functie wordt het standaardgedrag van het formulier (het opnieuw laden van de pagina) voorkomen met behulp van e.preventDefault(). Hierdoor wordt voorkomen dat het formulier de standaardactie uitvoert, zodat je JavaScript-code kunt uitvoeren om de gegevens te verzamelen en te verwerken
+4. Een nieuw FormData-object wordt gemaakt met behulp van het formulier. Hiermee worden alle ingevulde velden en hun waarden verzameld
+5. De constante selectedValues wordt geïnitialiseerd als een leeg object. Dit object kan worden gebruikt om geselecteerde waarden op te slaan, maar in de gegeven code wordt het niet gebruikt
+6. Een fetch-verzoek wordt gemaakt naar de URL die is opgegeven in het "action"-attribuut van het formulier. Dit is de bestemming waar de formuliergegevens naartoe worden gestuurd
+7. Het verzoeksmethode is ingesteld op "POST" en de formuliergegevens worden als body van het verzoek verzonden
+8. De response van het verzoek wordt afgehandeld in een keten van Promise-resoluties. Eerst wordt de response geconverteerd naar JSON-formaat met behulp van de response.json()-methode
+9. n de tweede .then()-blok wordt de verwerkte respons (data) afgedrukt in de console en wordt een nieuw venster geopend met de "/week-schedule"-pagina. Dit gebeurt nadat het verzoek succesvol is afgehandeld en de responsgegevens beschikbaar zijn
+
+Kort samengevat verzamelt deze code de ingevulde formuliergegevens, stuurt ze naar de server via een POST-verzoek en verwerkt de response van de server.
+
+```js
+// POST the data in the Google Spreadsheet
+const form = document.getElementById("sheetdb-form");
+form.addEventListener("submit", (e) => {
+    e.preventDefault();
+
+    const formData = new FormData(document.getElementById("sheetdb-form"));
+    const selectedValues = {};
+
+    // Loop over the office-days checkboxes and add the selected values to the object
+    document.querySelectorAll('input[name="data[office-days]"]:checked').forEach((checkbox) => {
+        const valueOffice = checkbox.value;
+        if (!selectedValues["office-days"]) {
+            selectedValues["office-days"] = [];
+        }
+        selectedValues["office-days"].push(valueOffice);
+    });
+
+    // Loop over the allergy checkboxes and add the selected values to the object
+    document.querySelectorAll('input[name="data[allergy]"]:checked').forEach((checkbox) => {
+        const valueAllergy = checkbox.value;
+        if (!selectedValues["allergy"]) {
+            selectedValues["allergy"] = [];
+        }
+        selectedValues["allergy"].push(valueAllergy);
+    });
+
+    // Loop over the object with selected values and add them to the FormData
+    for (const name in selectedValues) {
+        formData.append(name, selectedValues[name].join(","));
+    }
+
+    fetch(form.action, {
+        method: "POST",
+        body: formData,
+    })
+        .then((response) => response.json())
+        .then((data) => {
+            // Process the response of the SheetDB here
+            console.log(data);
+            window.open("/week-schedule", "_blank");
+        });
+});
+```
