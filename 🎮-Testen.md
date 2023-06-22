@@ -3,5 +3,3 @@
 ## Performance test
 
 ## Progressive enhancement
-
-## Lighthouse
