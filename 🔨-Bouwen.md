@@ -229,7 +229,7 @@ De code controleert of er personen beschikbaar zijn op donderdag en laat de name
 ```
 
 ### Week-schedule.ejs
-De code in week-schedule.ejs genereert dynamisch de inhoud voor elke dag van de week op basis van de gegevens in de "scheduleData" array. Voor elke dag worden de personen die op die dag werken weergegeven en er is een knop beschikbaar om je aan te melden voor de week. Het <div>-element met de class "active" wordt gebruikt om de eerste dag (maandag) standaard als actief te markeren.
+De code in week-schedule.ejs genereert dynamisch de inhoud voor elke dag van de week op basis van de gegevens in de "scheduleData" array. Voor elke dag worden de personen die op die dag werken weergegeven en er is een knop beschikbaar om je aan te melden voor de week. Het `<div>-element` met de class "active" wordt gebruikt om de eerste dag (maandag) standaard als actief te markeren.
 
 ```ejs
 <div class="tab-content">
