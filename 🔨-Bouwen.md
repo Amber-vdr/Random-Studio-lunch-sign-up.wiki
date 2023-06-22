@@ -185,3 +185,31 @@ form.addEventListener("submit", (e) => {
 ```
 
 ### GET - De data in day-schedule en week-schedula laten zien
+Voor de day-schedule en week-schedule heb ik verschillende routes aangemaakt. Samengevat, haalt de code in day-schedule gegevens op van een bepaalde URL, filtert de gegevens op basis van de werkdagen (in dit geval donderdag), en rendert vervolgens de "day-schedule" view met de bijbehorende gegevens.
+
+Voor de week-schedule gebeurd er eigenlijk precies hetzelfde, zonder het filteren van de werkdagen.
+
+```js
+// Route voor de dagplanning
+server.get("/day-schedule", async (req, res) => {
+    try {
+        const dataDay = await fetchJson(url);
+        const personsThursday = dataDay.filter((entry) => entry.officeDays.includes("Thursday"));
+        res.render("day-schedule", { day: "Thursday", personsThursday });
+    } catch (error) {
+        console.log(error);
+        res.status(500).send("Er is een fout opgetreden bij het ophalen van de gegevens");
+    }
+});
+
+// Route voor de weekplanning
+server.get("/week-schedule", async (req, res) => {
+    try {
+        const dataWeek = await fetchJson(url);
+        res.render("week-schedule", { scheduleData: dataWeek }); // Geef de data door aan de template-renderfunctie
+    } catch (error) {
+        console.log(error);
+        res.status(500).send("Er is een fout opgetreden bij het ophalen van de gegevens");
+    }
+});
+```
