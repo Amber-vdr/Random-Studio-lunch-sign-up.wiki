@@ -31,4 +31,4 @@ Dit kan je fixen door deze code toe te voegen:
 ![image](https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861033/1c1cea3f-f76d-4ae5-a02b-2eb48cba05a3)
 
 
-## Progressive enhancement
+## User-test
