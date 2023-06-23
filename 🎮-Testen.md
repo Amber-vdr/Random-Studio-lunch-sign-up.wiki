@@ -21,7 +21,7 @@ Dit kan je fixen door bijvoorbeeld deze code toe te voegen:
 }
 ```
 
-2. Afbeeldingselementen hebben geen expliciete breedte en hoogte
+2. Afbeeldingselementen hebben geen expliciete breedte en hoogte 
 Dit kan je fixen door deze code toe te voegen:
 
 ```html
