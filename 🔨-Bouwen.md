@@ -1,13 +1,30 @@
 ## 👩🏼‍💻 Code Maaike
 Ik heb de tabs voor de dag-/week- en maandoverzicht gemaakt met behulp van een [voorbeeld van codepen](https://codepen.io/WebDevSimplified/pen/ewapgK).
-<img width="600" alt="Scherm­afbeelding 2023-06-25 om 10 58 46" src="https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/08a6888d-1297-42df-8ab4-0a7c953a769f">
+<img width="800" alt="Scherm­afbeelding 2023-06-25 om 10 58 46" src="https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/08a6888d-1297-42df-8ab4-0a7c953a769f">
 
-* [Dit is de code van de HTML](https://github.com/Amberhva/Random-Studio-lunch-sign-up/blob/bd44f062b1f9fe032c826bcfba8019f481e39892/views/day-schedule.ejs#L4)
-* [Dit is de code van de CSS]()
-* [Dit is de Javascript code]()
+* [Dit is de code van de HTML](https://github.com/Amberhva/Random-Studio-lunch-sign-up/blob/bd44f062b1f9
+<img width="1053" alt="Scherm­afbeelding 2023-06-25 om 11 02 48" src="https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/3de02017-ec38-4f4d-9603-9168fe63b7ba">
+fe032c826bcfba8019f481e39892/views/day-schedule.ejs#L4-L10)
+<img width="800" alt="Scherm­afbeelding 2023-06-25 om 11 02 48" src="https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/c17db756-b83e-44da-b655-3ca4da1d3117">
+
+* [Dit is de code van de CSS](https://github.com/Amberhva/Random-Studio-lunch-sign-up/blob/bd44f062b1f9fe032c826bcfba8019f481e39892/public/style.css#L147-L163)
+<img width="800" alt="Scherm­afbeelding 2023-06-25 om 11 00 28" src="https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/fa91d270-9b29-49e2-8d26-ffec220f3e81">
+
+* [Dit is de Javascript code](https://github.com/Amberhva/Random-Studio-lunch-sign-up/blob/bd44f062b1f9fe032c826bcfba8019f481e39892/public/script.js#L1C1-L17)
+<img width="800" alt="Scherm­afbeelding 2023-06-25 om 11 01 25" src="https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/b6faa7c4-4889-4076-bc6f-00d29403d832">
+
 
 ### Scroll-driven animation
 https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/34dcd2d4-a14d-44b4-841b-b6b23db4a474
+
+* [HTML code](https://github.com/Amberhva/Random-Studio-lunch-sign-up/blob/bd44f062b1f9fe032c826bcfba8019f481e39892/views/day-schedule.ejs#L17-L22)
+<img width="800" alt="Scherm­afbeelding 2023-06-25 om 11 05 15" src="https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/35fe36d6-f0e0-482c-8ede-4915e9399d22">
+
+* [CSS code y-scroll](https://github.com/Amberhva/Random-Studio-lunch-sign-up/blob/bd44f062b1f9fe032c826bcfba8019f481e39892/public/style.css#L218-L231)
+<img width="800" alt="Scherm­afbeelding 2023-06-25 om 11 07 35" src="https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/9d17fe6d-f296-46e5-a686-945a7102457c">
+
+* [CSS code animation](https://github.com/Amberhva/Random-Studio-lunch-sign-up/blob/bd44f062b1f9fe032c826bcfba8019f481e39892/public/style.css#L233-L251)
+<img width="1026" alt="Scherm­afbeelding 2023-06-25 om 11 08 58" src="https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/083c2bd9-46a9-477a-ab10-3400d71f9916">
 
 ## 👩🏼‍💻 Code Amber
 
