@@ -39,7 +39,7 @@ https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/024972e
 
 * [HTML code](https://github.com/Amberhva/Random-Studio-lunch-sign-up/blob/bd44f062b1f9fe032c826bcfba8019f481e39892/views/sign-up.ejs#L91-L96)
 <img width="800" alt="Scherm­afbeelding 2023-06-25 om 11 33 06" src="https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/10ec9e95-b2c1-4a10-b7b7-1b3c1a038695">
-* [CSS code](https://github.com/Amberhva/Random-Studio-lunch-sign-up/blob/bd44f062b1f9fe032c826bcfba8019f481e39892/public/sign-up.css#L214-L243)
+<br>* [CSS code](https://github.com/Amberhva/Random-Studio-lunch-sign-up/blob/bd44f062b1f9fe032c826bcfba8019f481e39892/public/sign-up.css#L214-L243)
 <img width="800" alt="Scherm­afbeelding 2023-06-25 om 11 35 19" src="https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/9de41377-1d2a-4822-ac2d-8e3f4e70c2e2">
 
 ## 👩🏼‍💻 Code Amber
