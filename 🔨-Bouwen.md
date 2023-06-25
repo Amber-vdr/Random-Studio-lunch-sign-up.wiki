@@ -2,9 +2,9 @@
 Ik heb de tabs voor de dag-/week- en maandoverzicht gemaakt met behulp van een [voorbeeld van codepen](https://codepen.io/WebDevSimplified/pen/ewapgK).
 <img width="800" alt="Scherm­afbeelding 2023-06-25 om 10 58 46" src="https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/08a6888d-1297-42df-8ab4-0a7c953a769f">
 
-* [Dit is de code van de HTML](https://github.com/Amberhva/Random-Studio-lunch-sign-up/blob/bd44f062b1f9
+* [Dit is de code van de HTML](https://github.com/Amberhva/Random-Studio-lunch-sign-up/blob/bd44f062b1f9fe032c826bcfba8019f481e39892/views/day-schedule.ejs#L4-L10)
 <img width="1053" alt="Scherm­afbeelding 2023-06-25 om 11 02 48" src="https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/3de02017-ec38-4f4d-9603-9168fe63b7ba">
-fe032c826bcfba8019f481e39892/views/day-schedule.ejs#L4-L10)
+
 <img width="800" alt="Scherm­afbeelding 2023-06-25 om 11 02 48" src="https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/c17db756-b83e-44da-b655-3ca4da1d3117">
 
 * [Dit is de code van de CSS](https://github.com/Amberhva/Random-Studio-lunch-sign-up/blob/bd44f062b1f9fe032c826bcfba8019f481e39892/public/style.css#L147-L163)
@@ -15,6 +15,7 @@ fe032c826bcfba8019f481e39892/views/day-schedule.ejs#L4-L10)
 
 
 ### Scroll-driven animation
+Voor het scrollen van de namen die allemaal mee eten, heb ik een scroll-driven animation gebruikt, en ervoor gezorgt dat je ook alleen dat stukje kunt scrollen in plaats van de hele pagina. Hieronder heb ik de code daarover laten zien.
 https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/34dcd2d4-a14d-44b4-841b-b6b23db4a474
 
 * [HTML code](https://github.com/Amberhva/Random-Studio-lunch-sign-up/blob/bd44f062b1f9fe032c826bcfba8019f481e39892/views/day-schedule.ejs#L17-L22)
