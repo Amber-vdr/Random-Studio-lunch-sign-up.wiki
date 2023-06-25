@@ -1,5 +1,6 @@
 ## 👩🏼‍💻 Code Maaike
 Ik heb de tabs voor de dag-/week- en maandoverzicht gemaakt met behulp van een [voorbeeld van codepen](https://codepen.io/WebDevSimplified/pen/ewapgK).
+<img width="600" alt="Scherm­afbeelding 2023-06-25 om 10 58 46" src="https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/08a6888d-1297-42df-8ab4-0a7c953a769f">
 
 * [Dit is de code van de HTML](https://github.com/Amberhva/Random-Studio-lunch-sign-up/blob/bd44f062b1f9fe032c826bcfba8019f481e39892/views/day-schedule.ejs#L4)
 * [Dit is de code van de CSS]()
