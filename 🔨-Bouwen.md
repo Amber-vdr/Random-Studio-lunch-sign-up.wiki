@@ -27,6 +27,14 @@ https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/34dcd2d
 * [CSS code animation](https://github.com/Amberhva/Random-Studio-lunch-sign-up/blob/bd44f062b1f9fe032c826bcfba8019f481e39892/public/style.css#L233-L251)
 <img width="1026" alt="Scherm­afbeelding 2023-06-25 om 11 08 58" src="https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/083c2bd9-46a9-477a-ab10-3400d71f9916">
 
+*[Keyframes](https://github.com/Amberhva/Random-Studio-lunch-sign-up/blob/bd44f062b1f9fe032c826bcfba8019f481e39892/public/style.css#L691-L709)
+<img width="800" alt="Scherm­afbeelding 2023-06-25 om 11 30 03" src="https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/a987fc72-aed1-4427-9f45-69cb18601af8">
+
+
+
+### Loader in de button
+
+
 ## 👩🏼‍💻 Code Amber
 
 ### SheetDB - Google Spreadsheet
