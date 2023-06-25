@@ -17,7 +17,10 @@ Ik heb de tabs voor de dag-/week- en maandoverzicht gemaakt met behulp van een [
 
 ### Scroll-driven animation
 Voor het scrollen van de namen die allemaal mee eten, heb ikeen scroll-driven animation gebruikt, en ervoor gezorgt dat je ook alleen dat stukje kunt scrollen in plaats van de hele pagina. Hieronder heb ik de code daarover laten zien.
-https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/34dcd2d4-a14d-44b4-841b-b6b23db4a474
+
+https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/024972e4-18c0-4a79-8d7a-7f385b73a792
+
+
 
 * [HTML code](https://github.com/Amberhva/Random-Studio-lunch-sign-up/blob/bd44f062b1f9fe032c826bcfba8019f481e39892/views/day-schedule.ejs#L17-L22)
 <img width="800" alt="Scherm­afbeelding 2023-06-25 om 11 05 15" src="https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/35fe36d6-f0e0-482c-8ede-4915e9399d22">
