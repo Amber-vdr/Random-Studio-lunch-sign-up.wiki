@@ -36,3 +36,6 @@ We hebben een user test gedaan. We hebben 3 opdrachten gemaakt en genoteerd per 
 ![WhatsApp Image 2023-06-23 at 21 42 02](https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/5a7e1491-e9db-41b1-9cdb-bc18e20ae980)
 ![WhatsApp Image 2023-06-23 at 21 42 02](https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/7544339e-9b05-4789-80aa-6db0d7e883dc)
 ![WhatsApp Image 2023-06-23 at 21 42 02](https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/57b80dcc-d83e-4199-b879-e3366edf0e93)
+
+### Verbeterpunten
+* 
