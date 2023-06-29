@@ -38,4 +38,7 @@ We hebben een user test gedaan. We hebben 3 opdrachten gemaakt en genoteerd per 
 ![WhatsApp Image 2023-06-23 at 21 42 02](https://github.com/Amberhva/Random-Studio-lunch-sign-up/assets/112861144/57b80dcc-d83e-4199-b879-e3366edf0e93)
 
 ### Verbeterpunten
-* 
+* Bij de preference sectie zou je de knoppen ook weer uit moeten kunnen zetten als je er nog een keer op klikt.
+* Meerdere preferences kunnen selecteren
+* Oogje bij wachtwoord zetten
+* +1 knop toevoegen met een soort knop "will you bring any guests?" -> How many
